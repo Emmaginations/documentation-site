@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portuguese Man of War — Developer Docs</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <img src="data:image/svg+xml;utf8,
+          <svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 48 48'>
+            <defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%23906cff'/><stop offset='1' stop-color='%2382d0ff'/></linearGradient></defs>
+            <rect rx='8' width='48' height='48' fill='url(%23g)'/>
+            <path d='M12 28c3-6 14-6 17 0-3 6-14 6-17 0z' fill='rgba(0,0,0,0.07)'/>
+            <circle cx='24' cy='18' r='6' fill='white' opacity='0.18'/>
+            <path d='M19 14c2-3 10-3 12 0' stroke='white' stroke-width='1.2' stroke-linecap='round' fill='none' opacity='0.9'/>
+          </svg>" alt="logo" />
+        <div>
+          <div class="title">Portuguese Man of War</div>
+          <div class="subtitle">Developer Documentation — Underwater FPS</div>
+        </div>
+      </div>
+
+      <nav class="topnav">
+        <input id="search" placeholder="Search docs..." />
+        <a href="#/overview" data-link>Overview</a>
+        <a href="#/architecture" data-link>Architecture</a>
+        <a href="#/systems" data-link>Gameplay Systems</a>
+        <a href="#/combat" data-link>Combat & Weapons</a>
+        <a href="#/ai" data-link>AI & Enemies</a>
+        <a href="#/network" data-link>Networking</a>
+        <a href="#/api" data-link>Developer API</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <aside class="sidebar">
+        <h3>Contents</h3>
+        <ul id="toc">
+          <!-- TOC populated by JS -->
+        </ul>
+
+        <section class="meta">
+          <h4>Build</h4>
+          <p>branch: <strong>main</strong></p>
+          <p>version: <strong>0.9.2-alpha</strong></p>
+          <p>last build: <strong>2025-11-16</strong></p>
+          <button id="download-sample">Download Sample Build Info</button>
+        </section>
+      </aside>
+
+      <article id="page" class="docpage">
+        <!-- Content injected by JS -->
+      </article>
+    </main>
+
+    <footer class="footer">
+      <div>© Studio Nautilus • Documentation generated for internal dev use</div>
+      <div class="links">
+        <small>Suggested workflow: edit markdown sources > build static bundle > push to Azure Static Web Apps</small>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
